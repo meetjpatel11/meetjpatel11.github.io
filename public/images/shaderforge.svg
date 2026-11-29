@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1626"/>
+      <stop offset="1" stop-color="#143248"/>
+    </linearGradient>
+    <linearGradient id="water" x1="160" y1="260" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#4FE3C1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <!-- Stylized Water Plane with Shoreline Foam -->
+  <polygon points="400,200 660,295 400,390 140,295" fill="url(#water)" opacity="0.88" stroke="#BAE6FD" stroke-width="3"/>
+  <polygon points="400,220 560,280 400,340 240,280" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="10 8" opacity="0.75"/>
+  <!-- Stylized Low-Poly Island Terrain -->
+  <polygon points="400,150 535,235 400,290 265,235" fill="#173B3B" stroke="#4FE3C1" stroke-width="2.5"/>
+  <polygon points="400,150 535,235 400,220" fill="#1E524E"/>
+  <!-- Wireframe Shader Split Overlay (Right Half) -->
+  <g stroke="#FF6A14" stroke-width="2" opacity="0.9">
+    <line x1="400" y1="150" x2="400" y2="390"/>
+    <polygon points="400,150 535,235 468,263" fill="none"/>
+    <polygon points="400,220 535,235 400,290" fill="none"/>
+    <polygon points="468,263 535,235 660,295" fill="none"/>
+  </g>
+  <!-- Stylized Low-Poly Crystals & Wind Trees -->
+  <polygon points="325,215 348,132 372,215" fill="#4FE3C1" stroke="#CCFBF1" stroke-width="2"/>
+  <polygon points="355,222 376,158 394,222" fill="#12A586" stroke="#99F6E4" stroke-width="2"/>
+  <polygon points="445,212 465,148 485,212" fill="none" stroke="#FF6A14" stroke-width="3"/>
+  <polygon points="465,148 475,180 455,180" fill="#FF6A14" opacity="0.45"/>
+  <!-- Floating Shader Nodes -->
+  <rect x="110" y="95" width="92" height="54" rx="10" fill="#152A44" stroke="#4FE3C1" stroke-width="2.5"/>
+  <circle cx="192" cy="122" r="5" fill="#FF6A14"/>
+  <path d="M197 122 C245 122 250 175 305 175" stroke="#4FE3C1" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <rect x="595" y="100" width="96" height="54" rx="10" fill="#152A44" stroke="#FF6A14" stroke-width="2.5"/>
+  <circle cx="605" cy="127" r="5" fill="#4FE3C1"/>
+  <path d="M600 127 C550 127 545 175 490 175" stroke="#FF6A14" stroke-width="2.5" stroke-dasharray="6 5"/>
+</svg>

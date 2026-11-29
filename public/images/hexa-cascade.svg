@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0D1828"/>
+      <stop offset="1" stop-color="#1A2E52"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.48" r="0.45">
+      <stop offset="0" stop-color="#4FE3C1" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#0D1828" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+  <!-- Subtle background hex grid -->
+  <g opacity="0.16" stroke="#4FE3C1" stroke-width="2">
+    <polygon points="180,110 220,87 260,110 260,156 220,179 180,156"/>
+    <polygon points="260,110 300,87 340,110 340,156 300,179 260,156"/>
+    <polygon points="500,260 540,237 580,260 580,306 540,329 500,306"/>
+    <polygon points="580,260 620,237 660,260 660,306 620,329 580,306"/>
+  </g>
+  <!-- Center Hex Cluster -->
+  <!-- Top Orange Hex -->
+  <g transform="translate(340,72)">
+    <polygon points="60,8 112,38 112,98 60,128 8,98 8,38" fill="#A83A00"/>
+    <polygon points="60,0 112,30 112,90 60,120 8,90 8,30" fill="#FF6A14" stroke="#FFC299" stroke-width="3"/>
+    <polygon points="60,14 96,35 60,56 24,35" fill="#FF9A52" opacity="0.7"/>
+  </g>
+  <!-- Left Mint Hex -->
+  <g transform="translate(232,140)">
+    <polygon points="60,8 112,38 112,98 60,128 8,98 8,38" fill="#0C7B63"/>
+    <polygon points="60,0 112,30 112,90 60,120 8,90 8,30" fill="#4FE3C1" stroke="#BFFAEA" stroke-width="3"/>
+    <polygon points="60,14 96,35 60,56 24,35" fill="#9AF4DF" opacity="0.7"/>
+  </g>
+  <!-- Center Sky Hex -->
+  <g transform="translate(340,208)">
+    <polygon points="60,8 112,38 112,98 60,128 8,98 8,38" fill="#0B5F8A"/>
+    <polygon points="60,0 112,30 112,90 60,120 8,90 8,30" fill="#38BDF8" stroke="#BAE6FD" stroke-width="3"/>
+    <polygon points="60,14 96,35 60,56 24,35" fill="#7DD3FC" opacity="0.7"/>
+  </g>
+  <!-- Right Violet Hex -->
+  <g transform="translate(448,140)">
+    <polygon points="60,8 112,38 112,98 60,128 8,98 8,38" fill="#52369E"/>
+    <polygon points="60,0 112,30 112,90 60,120 8,90 8,30" fill="#A78BFA" stroke="#DDD6FE" stroke-width="3"/>
+    <polygon points="60,14 96,35 60,56 24,35" fill="#C4B5FD" opacity="0.7"/>
+  </g>
+  <!-- Floating Gold Hex -->
+  <g transform="translate(448,274)">
+    <polygon points="60,8 112,38 112,98 60,128 8,98 8,38" fill="#9C6A08"/>
+    <polygon points="60,0 112,30 112,90 60,120 8,90 8,30" fill="#FACC15" stroke="#FEF08A" stroke-width="3"/>
+  </g>
+  <!-- Combo Sparks -->
+  <circle cx="205" cy="120" r="6" fill="#FF6A14"/>
+  <circle cx="595" cy="145" r="8" fill="#4FE3C1"/>
+  <circle cx="260" cy="340" r="5" fill="#38BDF8"/>
+  <circle cx="635" cy="315" r="6" fill="#FACC15"/>
+  <path d="M400 185 L410 205 L430 215 L410 225 L400 245 L390 225 L370 215 L390 205 Z" fill="#FFFFFF" opacity="0.9"/>
+</svg>

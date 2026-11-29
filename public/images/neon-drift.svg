@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#081224"/>
+      <stop offset="1" stop-color="#1E3560"/>
+    </linearGradient>
+    <linearGradient id="road" x1="400" y1="220" x2="400" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14233C"/>
+      <stop offset="1" stop-color="#0A1120"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <!-- Midnight Moon & Skyline -->
+  <circle cx="620" cy="105" r="46" fill="#FF6A14" opacity="0.88"/>
+  <rect x="60" y="155" width="44" height="75" fill="#101E38"/>
+  <rect x="112" y="130" width="56" height="100" fill="#132544"/>
+  <rect x="180" y="165" width="38" height="65" fill="#0F1C34"/>
+  <rect x="520" y="145" width="54" height="85" fill="#132544"/>
+  <rect x="588" y="122" width="64" height="108" fill="#101E38"/>
+  <rect x="665" y="158" width="52" height="72" fill="#132544"/>
+  <!-- Horizon Glow -->
+  <rect y="222" width="800" height="6" fill="#4FE3C1" opacity="0.75"/>
+  <!-- Curved Asphalt Track -->
+  <path d="M0 228 H800 V450 H0 Z" fill="url(#road)"/>
+  <path d="M120 450 Q310 290 430 228" stroke="#4FE3C1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M680 450 Q520 300 470 228" stroke="#4FE3C1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M400 450 Q425 320 450 228" stroke="#F5F0E8" stroke-width="5" stroke-dasharray="22 18" opacity="0.55"/>
+  <!-- Glowing Orange Drift Tire Trails -->
+  <path d="M190 430 C275 375 340 335 375 305" stroke="#FF6A14" stroke-width="10" stroke-linecap="round" opacity="0.88"/>
+  <path d="M245 438 C320 385 385 345 420 315" stroke="#FF8A3D" stroke-width="8" stroke-linecap="round" opacity="0.75"/>
+  <!-- Stylized Low-Poly Drift Coupe Silhouette -->
+  <g transform="translate(330,260) rotate(-14)">
+    <polygon points="24,52 178,52 194,76 8,76" fill="#1B3555" stroke="#4FE3C1" stroke-width="3"/>
+    <polygon points="48,26 135,26 162,52 28,52" fill="#25415F" stroke="#4FE3C1" stroke-width="3"/>
+    <polygon points="56,31 128,31 146,48 42,48" fill="#38BDF8" opacity="0.65"/>
+    <!-- Tail Lights -->
+    <rect x="14" y="57" width="22" height="8" rx="3" fill="#FF6A14"/>
+    <rect x="158" y="57" width="24" height="8" rx="3" fill="#FF6A14"/>
+    <!-- Wheels -->
+    <circle cx="48" cy="78" r="16" fill="#0B1220" stroke="#F5F0E8" stroke-width="4"/>
+    <circle cx="152" cy="78" r="16" fill="#0B1220" stroke="#F5F0E8" stroke-width="4"/>
+  </g>
+</svg>

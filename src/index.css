@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* "Engine Forge / Indie Console" Dark Theme */
+  --bg: #12131a;
+  --bg-2: #181a24;
+  --surface: #1e2130;
+  --surface-2: #262a3d;
+  --screen: #0c0d12;
+  --ink: #f4f2ed;
+  --muted: #9fa6bc;
+  --line: #31364f;
+
+  /* Arcade Coral-Crimson + Cartridge Gold + Pixel Emerald */
+  --gold: #ff4f5e;
+  --gold-ink: #1a0608;
+  --gold-text: #ff7582;
+  --name: #ff4f5e;
+  --name-shade: #991b27;
+
+  --mint: #2ceaa3;
+  --mint-ink: #04291c;
+  --amber: #ffca3a;
+
+  --shadow: 0 8px 0 rgba(0, 0, 0, 0.34);
+  --pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Contact Desk Room Scene */
+  --wall: #1a1d2b;
+  --wall-2: #141722;
+  --wain: #182b2c;
+  --floor: #312520;
+  --wood: #6e4a35;
+  --sky: #0c0f1d;
+  --sky-2: #24294a;
+  --lamp: rgba(255, 79, 94, 0.16);
+}
+
+[data-theme='light'] {
+  /* "Studio Cartridge Paper" Light Theme */
+  --bg: #f3efe9;
+  --bg-2: #e7e1d8;
+  --surface: #ffffff;
+  --surface-2: #f7f4ef;
+  --screen: #141722;
+  --ink: #161822;
+  --muted: #5a6075;
+  --line: #d6cfc5;
+
+  --gold: #ff4f5e;
+  --gold-ink: #ffffff;
+  --gold-text: #c92a38;
+  --name: #f03e4d;
+  --name-shade: #9e1b27;
+
+  --mint: #10a370;
+  --mint-ink: #ffffff;
+  --amber: #d99b00;
+
+  --shadow: 0 8px 0 #d1c9bd;
+
+  --wall: #ebe5dc;
+  --wall-2: #ded6ca;
+  --wain: #c5ded6;
+  --floor: #9c7858;
+  --wood: #b0855f;
+  --sky: #88c4f2;
+  --sky-2: #d6ecfc;
+  --lamp: rgba(255, 202, 58, 0.18);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 28px;
+    background-color: var(--bg);
+    color: var(--ink);
+  }
+
+  body {
+    font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg);
+    color: var(--ink);
+    overflow-x: hidden;
+    transition:
+      background-color 0.25s ease,
+      color 0.25s ease;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--mint);
+    outline-offset: 3px;
+  }
+}
+
+.tactile-card {
+  background-color: var(--surface);
+  border: 2px solid var(--line);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  transition:
+    transform 0.24s var(--pop),
+    border-color 0.2s ease,
+    background-color 0.25s ease;
+}
+
+.tactile-card-hover:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+}
+
+.btn-arcade {
+  transition:
+    transform 0.1s ease,
+    filter 0.15s ease,
+    background-color 0.2s ease;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.22);
+}
+
+.btn-arcade:hover {
+  filter: brightness(1.07);
+}
+
+.btn-arcade:active {
+  transform: scale(0.95);
+}
+
+.btn-ghost-arcade {
+  background-color: var(--surface);
+  border: 2px solid var(--line);
+  color: var(--ink);
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.14);
+  transition:
+    transform 0.1s ease,
+    border-color 0.15s ease,
+    background-color 0.2s ease;
+}
+
+.btn-ghost-arcade:hover {
+  border-color: var(--mint);
+}
+
+.btn-ghost-arcade:active {
+  transform: scale(0.95);
+}
+
+.name-3d {
+  color: var(--name);
+  text-shadow: 0 0.06em 0 var(--name-shade);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
