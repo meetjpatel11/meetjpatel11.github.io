@@ -33,7 +33,7 @@ export const profileData = {
   },
   resumeLabel: 'Resume',
   resumeUrl: './resume.pdf',
-  email: 'meet.jpatel.m11@gmail.com',
+  email: 'meetpatel.id.dev@gmail.com',
   stats: [
     { value: '1.5+ yrs', label: 'Commercial Unity & C# experience' },
     { value: '10+', label: 'Commercial & indie titles built' },
@@ -67,8 +67,8 @@ export const profileData = {
     {
       id: 'email',
       label: 'Email',
-      handle: 'meet.jpatel.m11@gmail.com',
-      url: 'mailto:meet.jpatel.m11@gmail.com',
+      handle: 'meetpatel.id.dev@gmail.com',
+      url: 'mailto:meetpatel.id.dev@gmail.com',
     },
   ],
 };
