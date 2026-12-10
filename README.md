@@ -60,3 +60,29 @@ git push -u origin main
 3. Every push to `main` will automatically trigger [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), build `dist/`, and publish your site to `https://<your-github-username>.github.io/`.
 
 > **Note:** `vite.config.js` sets `base: './'`, so if you ever deploy to a project repository (`<username>.github.io/<repo-name>/`) instead of a root user site, relative assets will continue to load cleanly.
+
+---
+
+## 4. Visitor Analytics (private)
+
+The site loads a tiny, cookie-free [GoatCounter](https://www.goatcounter.com/) script from `index.html`. No counters or stats are displayed on the page — only you can see them after logging in. It records visits, referrers (where people came from), campaign tags, browsers, operating systems, screen sizes, languages, countries, and top pages.
+
+- **Dashboard:** <https://meetjpatel11.goatcounter.com> (login required)
+- **No cookie banner needed:** GoatCounter does not use cookies and does not store IP addresses.
+
+### One-time setup
+1. Create a free account at <https://www.goatcounter.com/signup> using the site code `meetjpatel11`.
+2. If that code is already taken, choose another and update the `data-goatcounter` URL in `index.html`.
+3. Deploy. New visits appear in the dashboard within seconds.
+
+### Tag your shared links
+Append `?ref=` to links you share so the dashboard shows exactly which channel sent the visit:
+
+- `https://meetjpatel11.github.io/?ref=linkedin`
+- `https://meetjpatel11.github.io/?ref=resume`
+- `https://meetjpatel11.github.io/?ref=github`
+
+### Don't count your own visits
+Open the live site once with `#toggle-goatcounter` at the end (e.g. `https://meetjpatel11.github.io/#toggle-goatcounter`) and confirm the popup. That browser will be excluded from then on.
+
+> **Tip:** Ad blockers can prevent the analytics script from loading, so the numbers will always be slightly lower than reality — fine for spotting trends.
