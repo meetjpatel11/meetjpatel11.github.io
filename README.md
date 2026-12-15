@@ -65,24 +65,25 @@ git push -u origin main
 
 ## 4. Visitor Analytics (private)
 
-The site loads a tiny, cookie-free [GoatCounter](https://www.goatcounter.com/) script from `index.html`. No counters or stats are displayed on the page — only you can see them after logging in. It records visits, referrers (where people came from), campaign tags, browsers, operating systems, screen sizes, languages, countries, and top pages.
+The site loads cookie-free [GoatCounter](https://www.goatcounter.com/) and **Cloudflare Web Analytics** from `index.html`. No counters or stats are displayed on the page — only you can see them after logging in.
 
-- **Dashboard:** <https://meetjpatel11.goatcounter.com> (login required)
-- **No cookie banner needed:** GoatCounter does not use cookies and does not store IP addresses.
+- **GoatCounter Dashboard:** <https://meetjpatel11.goatcounter.com> (login required)
+- **Cloudflare Dashboard:** <https://dash.cloudflare.com/> (**Analytics & Logs → Web Analytics**)
+- **No cookie banner needed:** Neither GoatCounter nor Cloudflare Web Analytics uses cookies.
 
-### One-time setup
-1. Create a free account at <https://www.goatcounter.com/signup> using the site code `meetjpatel11`.
-2. If that code is already taken, choose another and update the `data-goatcounter` URL in `index.html`.
-3. Deploy. New visits appear in the dashboard within seconds.
+### Tag your shared links (fix missing referrers)
+Sites like LinkedIn, Discord, WhatsApp, and email apps strip the `Referer` header. Append `?ref=` (or `?utm_source=`) to links you share so GoatCounter's **Campaigns** section shows the exact source:
 
-### Tag your shared links
-Append `?ref=` to links you share so the dashboard shows exactly which channel sent the visit:
-
+- `https://meetjpatel11.github.io/?ref=itch`
 - `https://meetjpatel11.github.io/?ref=linkedin`
 - `https://meetjpatel11.github.io/?ref=resume`
 - `https://meetjpatel11.github.io/?ref=github`
 
+### Optional: Bypass ad blockers via Cloudflare Pages (closest to itch.io)
+On raw `github.io`, ad blockers (uBlock Origin, Brave Shields) can block `gc.zgo.at` and `static.cloudflareinsights.com`. If you deploy this repo to **Cloudflare Pages** (free):
+- Build command: `npm run build`, Output directory: `dist`
+- `functions/pulse/[[path]].js` and `public/_routes.json` automatically proxy GoatCounter through your own origin (`/pulse/s.js` and `/pulse/c`), forwarding the visitor's real IP via `CF-Connecting-IP`.
+- `index.html` automatically uses the same-origin `/pulse/*` proxy on non-`github.io` hosts and falls back to `gc.zgo.at` on GitHub Pages.
+
 ### Don't count your own visits
 Open the live site once with `#toggle-goatcounter` at the end (e.g. `https://meetjpatel11.github.io/#toggle-goatcounter`) and confirm the popup. That browser will be excluded from then on.
-
-> **Tip:** Ad blockers can prevent the analytics script from loading, so the numbers will always be slightly lower than reality — fine for spotting trends.

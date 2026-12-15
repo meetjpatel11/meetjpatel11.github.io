@@ -21,10 +21,59 @@
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
     <!-- Private, cookie-free visitor analytics (nothing is shown on the page) -->
+    <script>
+      window.goatcounter = {
+        path: function () {
+          return location.pathname || '/';
+        },
+      };
+      (function () {
+        var host = location.hostname;
+        var useProxy =
+          host &&
+          !host.endsWith('.github.io') &&
+          host !== 'localhost' &&
+          host !== '127.0.0.1';
+
+        function loadGoatCounter(src, endpoint, fallbackOnError) {
+          var script = document.createElement('script');
+          script.async = true;
+          script.src = src;
+          script.setAttribute('data-goatcounter', endpoint);
+          if (fallbackOnError) {
+            script.onerror = function () {
+              script.remove();
+              loadGoatCounter(
+                'https://gc.zgo.at/count.js',
+                'https://meetjpatel11.goatcounter.com/count',
+                false
+              );
+            };
+          }
+          document.body.appendChild(script);
+        }
+
+        if (useProxy) {
+          loadGoatCounter(
+            location.origin + '/pulse/s.js',
+            location.origin + '/pulse/c',
+            true
+          );
+        } else {
+          loadGoatCounter(
+            'https://gc.zgo.at/count.js',
+            'https://meetjpatel11.goatcounter.com/count',
+            false
+          );
+        }
+      })();
+    </script>
+    <!-- Cloudflare Web Analytics -->
     <script
-      data-goatcounter="https://meetjpatel11.goatcounter.com/count"
-      async
-      src="https://gc.zgo.at/count.js"
+      type="module"
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon='{"token": "2cfea508808a40838e4d7cef78000e12"}'
     ></script>
+    <!-- End Cloudflare Web Analytics -->
   </body>
 </html>
